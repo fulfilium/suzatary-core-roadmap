@@ -156,7 +156,7 @@
         "lastModified": 1796092479,
         "narHash": "sha256-pLIDHVeXOAFUmavHqONnZdNrUst20ykhTFhWyPXWWI8=",
         "ref": "master",
-        "rev": "124b093e3f43f91ed7c005917679cf8f669940df",
+        "rev": "1027e1404d549b905a5b31c0cae4e30ecf362134",
         "revCount": 788,
         "type": "git",
         "url": "https://github.com/fulfilium/suzatary-core"
