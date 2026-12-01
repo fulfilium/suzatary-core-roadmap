@@ -105,13 +105,13 @@
         "narHash": "sha256-4lHpxaqjLjtNfZPAIidDL+XweqPHs3HmhRO926Kxswc=",
         "owner": "fulfilium",
         "repo": "prodrome",
-        "rev": "f8c863df3e7888e490d16569d399046171f1f300",
+        "rev": "7049bdd06977aa8656f2bafa9b91fd9685d2b54f",
         "type": "github"
       },
       "original": {
         "owner": "fulfilium",
         "repo": "prodrome",
-        "rev": "f8c863df3e7888e490d16569d399046171f1f300",
+        "rev": "7049bdd06977aa8656f2bafa9b91fd9685d2b54f",
         "type": "github"
       }
     },
@@ -153,11 +153,11 @@
         "typst-design": "typst-design"
       },
       "locked": {
-        "lastModified": 1796092479,
-        "narHash": "sha256-pLIDHVeXOAFUmavHqONnZdNrUst20ykhTFhWyPXWWI8=",
+        "lastModified": 1796105984,
+        "narHash": "sha256-njOdfjDxBJUlHsIclYsuqpfwMH/MX/bgRjA35U50LOk=",
         "ref": "master",
-        "rev": "1027e1404d549b905a5b31c0cae4e30ecf362134",
-        "revCount": 788,
+        "rev": "134948a678b1581a97fcb1096bc2d44374f5e469",
+        "revCount": 808,
         "type": "git",
         "url": "https://github.com/fulfilium/suzatary-core"
       },
