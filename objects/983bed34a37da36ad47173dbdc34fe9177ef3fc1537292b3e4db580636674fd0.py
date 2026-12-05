@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('03dc63ceac41c705853c27b01734a11095d8746f9591aa78c56020991702ff18',), event=Completed(todo='contextcostclock', at=datetime(2026, 12, 5, 15, 26, 46, 384168), actor='bmabsout', note='Pull request 35 made the law count allocations, not processor time.'))
