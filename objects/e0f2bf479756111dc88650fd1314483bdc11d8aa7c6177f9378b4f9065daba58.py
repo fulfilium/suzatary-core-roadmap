@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('f11f89502fea3f17ad0dc15477d5d386df6d336ed30b49b8f0a014a4e803e432',), event=Completed(todo='inheritedprice', at=datetime(2026, 12, 6, 7, 35, 50, 837923), actor='bmabsout', note=''))
