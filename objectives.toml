@@ -1,0 +1,104 @@
+# The objectives of the roadmap, strictest first (docs/OBJECTIVES-PLAN-2026-12-09.md in
+# suzatary-core). The roadmap's health is the geometric mean of these objectives; each objective
+# is a mean of its open todos. A todo that no objective names is under the default.
+
+genesis = "e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce"
+default = "simplicity"
+
+# The owner's data is safe: nothing lost and nothing leaked.
+[[objective]]
+name = "safety"
+exponent = -4.0
+todos = [
+  "gateinstance",
+  "huskpinlaws",
+  "msswitch",
+  "publickeyoffer",
+  "refusedorphans",
+  "replicaasides",
+  "secretstorelock",
+  "trainleakstops",
+]
+
+# Ease of use, phone first.
+[[objective]]
+name = "ease"
+exponent = -1.0
+todos = [
+  "accountreads",
+  "calendarothers",
+  "cardlinks",
+  "datesaid",
+  "draftkeepswhole",
+  "foldedpeek",
+  "huskframewindow",
+  "inboxsteady",
+  "largetext",
+  "lensrestore",
+  "overviewevent",
+  "referencesread",
+  "rowpercent",
+  "suzatarytwotwo",
+  "tapsizes",
+  "tilesarrangements",
+  "wordwrap",
+  "writesaudit",
+]
+
+# Performance: start, sync and size.
+[[objective]]
+name = "performance"
+exponent = -1.0
+todos = [
+  "coldsyncslow",
+  "criticalversions",
+  "frontiertips",
+  "inputdecoderonce",
+  "storegrowthmeasure",
+  "streamfirstcompile",
+  "typesettername",
+  "wasmsize",
+]
+
+# Simplicity: less code, one mechanism per job.
+[[objective]]
+name = "simplicity"
+exponent = -1.0
+todos = [
+  "agentsdocrules",
+  "consentslot",
+  "cssfromtokens",
+  "finishline",
+  "gatereports",
+  "literalderive",
+  "localstores",
+  "megaroadmap",
+  "repohealth",
+  "sceneisolation",
+  "scriptguardsrest",
+  "storelocksignored",
+  "testserverstops",
+]
+
+# Adoption: others can adopt it (self-hosting, plugins, documents).
+[[objective]]
+name = "adoption"
+exponent = -1.0
+todos = [
+  "apkprofile",
+  "connectorsrest",
+  "directmailonboarding",
+  "flooper",
+  "looptestsipv4",
+  "modelbyhttp",
+  "nonnixosdeploy",
+  "onboarding",
+  "ownedtokens",
+  "ownerwords",
+  "peerchat",
+  "pluginkit",
+  "roadmapedits",
+  "suzatarytwothree",
+  "userrepository",
+  "viewerapp",
+]
