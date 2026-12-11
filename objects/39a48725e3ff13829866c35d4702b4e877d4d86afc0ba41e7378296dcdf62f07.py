@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('e2a0a2bc74eb56adc0dcc6b665dcda31f245f8c16aef504ed5cece4980e8bdb7',), event=Cancelled(todo='criticalversions', at=datetime(2026, 12, 11, 11, 2, 55, 299930), actor='bmabsout', note='moot here: the fold is in the store library, whose roadmap holds the same work (ancestry-beyond-bitsets)'))
