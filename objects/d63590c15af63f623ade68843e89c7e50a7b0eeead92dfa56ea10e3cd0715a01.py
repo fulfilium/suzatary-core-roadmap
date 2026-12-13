@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('7200718820c1b309cb756c4ac22975b0ddf2e1775bc2308a6bdf8dc381340148',), event=EffectsRevised(todo='wasmsize', at=datetime(2026, 12, 13, 13, 11, 10, 700547), actor='bmabsout', effects=Open(moves=(('wasmshipsmall', Move(bound=AtLeast(level=0.7), likelihood=0.5)),)), note='moves +wasmshipsmall'))

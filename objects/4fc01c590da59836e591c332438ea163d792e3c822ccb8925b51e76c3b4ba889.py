@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('89aff3ed20cbe86b162e7b17380c8f8f5544a2c9495b4e91ce8b9ed9b8cee42d',), event=EffectsRevised(todo='cssfromtokens', at=datetime(2026, 12, 13, 13, 11, 13, 169797), actor='bmabsout', effects=Open(moves=(('oneowner', Move(bound=AtLeast(level=0.6), likelihood=1.0)),)), note='moves +oneowner'))
