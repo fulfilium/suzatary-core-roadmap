@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('e16d2fcc1a2732cab1cc1826837caf6ae660d0712c4befdd0bbc75975dc73da1',), event=Cancelled(todo='publickeyoffer', at=datetime(2026, 12, 13, 18, 21, 28, 376032), actor='bmabsout', note='Moves no situation: a refusal named in the log harms no data and misleads no reader of a page.'))
