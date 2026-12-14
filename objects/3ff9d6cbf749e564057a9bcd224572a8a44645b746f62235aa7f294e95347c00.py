@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('7343744850083bdd2ab6c07d59574825a40f7664358861293b1bde4a26d347a2',), event=EffectsRevised(todo='layoutlaws', at=datetime(2026, 12, 14, 12, 46, 54, 859692), actor='bmabsout', effects=Open(moves=(('pagessaytrue', Move(bound=AtLeast(level=0.5), likelihood=1.0)),)), note='moves +pagessaytrue'))
