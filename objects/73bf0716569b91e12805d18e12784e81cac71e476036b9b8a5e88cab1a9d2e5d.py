@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('86cfc33695b37044ae37c6da5ad60216e81c6cf15b09025a78e710b7e1fb578f',), event=EffectsRevised(todo='grouptermagree', at=datetime(2026, 12, 14, 7, 33, 44, 685045), actor='bmabsout', effects=Open(moves=(('oneowner', Move(bound=AtLeast(level=0.6), likelihood=1.0)),)), note='moves +oneowner'))
