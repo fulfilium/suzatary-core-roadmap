@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('c48d6e30f421422187cadae796e2a60ccb07f4cdd2f3a447e86315a431f10d2c',), event=EffectsRevised(todo='lookcmd', at=datetime(2026, 12, 14, 7, 47, 58, 587499), actor='bmabsout', effects=Open(moves=(('pagessaytrue', Move(bound=AtLeast(level=0.5), likelihood=1.0)),)), note='moves +pagessaytrue'))
