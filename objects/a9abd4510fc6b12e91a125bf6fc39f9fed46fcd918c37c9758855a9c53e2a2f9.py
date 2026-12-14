@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('f6f05f7f0919f30c05f4b5bd2bccdd03bdb5dcbba34439dbdf42265e499653b3',), event=Completed(todo='sendconfirmview', at=datetime(2026, 12, 14, 19, 42, 22, 1402), actor='bmabsout', note='core #361 merged'))
