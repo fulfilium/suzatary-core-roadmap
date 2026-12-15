@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('be652b4767365a4a6872fbfebd528d98084e5dac2bda53e7256802395344f48f',), event=EffectsRevised(todo='donelevelname', at=datetime(2026, 12, 15, 7, 57, 14, 805001), actor='bmabsout', effects=Open(moves=(('nowritelost', Move(bound=AtLeast(level=0.5), likelihood=0.9)),)), note='moves +nowritelost'))
