@@ -127,17 +127,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797378090,
-        "narHash": "sha256-HvMzK8GbwA5wF4bYc0PBVoCLuPFVNJGXm7cg27VZdAY=",
+        "lastModified": 1797413169,
+        "narHash": "sha256-ZiX/AuTBDiUEcOEgsu6RXo1SqtvI8wJU7OzrQpbTnVA=",
         "owner": "fulfilium",
         "repo": "prosopon",
-        "rev": "809c75de50ce0a05d88e7a97e3f9b90e49d49d70",
+        "rev": "3bffcaae58dea02edcdae6eb850f5ff3810652a4",
         "type": "github"
       },
       "original": {
         "owner": "fulfilium",
         "repo": "prosopon",
-        "rev": "809c75de50ce0a05d88e7a97e3f9b90e49d49d70",
+        "rev": "3bffcaae58dea02edcdae6eb850f5ff3810652a4",
         "type": "github"
       }
     },
@@ -180,11 +180,11 @@
         "typst-design": "typst-design"
       },
       "locked": {
-        "lastModified": 1797418559,
-        "narHash": "sha256-jUseR451aKVU1RWO217hD12uqVCcvKTSI3v4qtM5tjI=",
+        "lastModified": 1797421367,
+        "narHash": "sha256-N8V+qDvU67biWYqaWcnZ3xfWs69zAFn7OVQYPSgxYaA=",
         "ref": "master",
-        "rev": "f020a8e85a72597f47b90231b059f11315ad7fe9",
-        "revCount": 3356,
+        "rev": "98d4ca35606de25e5f58ee93f1cbba8195869e5c",
+        "revCount": 3377,
         "type": "git",
         "url": "https://github.com/fulfilium/suzatary-core"
       },
