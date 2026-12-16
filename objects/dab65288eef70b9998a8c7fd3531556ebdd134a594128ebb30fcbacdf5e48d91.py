@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('b7207b79ce21f893cf723a5a6b3422feda27710fcb6497d9266cfa315db974c0',), event=EffectsRevised(todo='copyjourneys1', at=datetime(2026, 12, 16, 1, 27, 13, 351711), actor='bmabsout', effects=Open(moves=(('nowritelost', Move(bound=AtLeast(level=0.9), likelihood=0.6)),)), note='moves +nowritelost'))

@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('26e55964cdb66d77aa5e6f687969629548e4fb2c1aedfacdde31061e1a0834f1',), event=EffectsRevised(todo='devicereport1', at=datetime(2026, 12, 16, 1, 27, 12, 357562), actor='bmabsout', effects=Open(moves=(('nowritelost', Move(bound=AtLeast(level=0.9), likelihood=0.4)),)), note='moves +nowritelost'))
