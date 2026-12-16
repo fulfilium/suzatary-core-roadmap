@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('f3864642c1d06693f1a01f60f6c1162ebd052389bcd26798a4687e887ae1feb0',), event=Completed(todo='copyoverlap', at=datetime(2026, 12, 16, 0, 21, 49, 228045), actor='bmabsout', note='#411 live in 2.1.499; the 12-15 23:3x probe at 412 px shows Copy under each block, covering no text'))
