@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('e0f5ee09c1db07c7e33d1fb888941b69ae286305659a942501fc293ad9aa8cda',), event=EffectsRevised(todo='todoshowtext', at=datetime(2026, 12, 20, 19, 12, 13, 183325), actor='bmabsout', effects=Open(moves=(('unitsusable', Move(bound=AtLeast(level=0.52), likelihood=0.6)),)), note='moves +unitsusable'))

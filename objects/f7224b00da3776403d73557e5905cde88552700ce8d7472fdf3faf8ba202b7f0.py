@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('6d4d4e0b6e69bbcbb9bef5dcc5a5e151c39b4615ab9931f2b290a3a4021280af',), event=EffectsRevised(todo='codezoom', at=datetime(2026, 12, 20, 19, 12, 10, 155040), actor='bmabsout', effects=Open(moves=(('unitsusable', Move(bound=AtLeast(level=0.6), likelihood=0.3)),)), note='moves +unitsusable'))
