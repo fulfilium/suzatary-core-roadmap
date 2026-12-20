@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('9cbebbd888487ac6942dbcbc28b52198fd782e6ba4d8f6f7716362b04233f131',), event=Completed(todo='pluginkit', at=datetime(2026, 12, 20, 15, 2, 57, 241592), actor='assistant', note='the release 2.2.0'))
