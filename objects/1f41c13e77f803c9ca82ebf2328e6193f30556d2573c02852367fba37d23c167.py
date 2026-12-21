@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('ba842a8ab111994e2c15264618c0965b1663efa81bd0057302d6ffaa7880a863',), event=SpecRevised(todo='dropcosts', at=datetime(2026, 12, 21, 14, 22, 46, 719435), actor='assistant', spec=Flat(value=0.2), note=''))
