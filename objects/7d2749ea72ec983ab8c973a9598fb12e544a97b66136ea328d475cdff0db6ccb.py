@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('9a6bd4dac002a11f092da734bc991be83cd304ff5b8cee89fe52c533db5eae3b',), event=SpecRevised(todo='layerhosts', at=datetime(2026, 12, 21, 10, 34, 40, 422104), actor='bmabsout', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +onelibrary +sourcelines'))
