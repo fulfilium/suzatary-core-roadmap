@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('4f44a86b6777f2273972a0c13e2afb7ccb62c1050167daff6d22255a9f659a08',), event=SpecRevised(todo='dogfood', at=datetime(2026, 12, 21, 10, 5, 19, 329325), actor='assistant', spec=Flat(value=0.3), note=''))

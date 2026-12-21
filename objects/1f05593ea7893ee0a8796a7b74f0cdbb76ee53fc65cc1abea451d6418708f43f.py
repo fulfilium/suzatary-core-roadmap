@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('094981a3a330246a7d344d242215c29bc4a8a5f91aa2244343c085b76466297e',), event=SpecRevised(todo='apkprofile', at=datetime(2026, 12, 21, 10, 5, 37, 715970), actor='assistant', spec=Flat(value=0.8), note=''))

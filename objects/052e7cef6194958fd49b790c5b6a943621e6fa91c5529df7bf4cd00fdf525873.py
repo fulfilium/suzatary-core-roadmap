@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('295d091b41c9fe249304dcd515a269675f105691e014f8eda605fe6b59d3b61d',), event=SpecRevised(todo='huskframewindow', at=datetime(2026, 12, 21, 10, 5, 20, 289799), actor='assistant', spec=Flat(value=0.35), note=''))

@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('cea3ea16bcae4f0fb9fd441620fc0f55b9474860162722d0808224abb19225ef',), event=SpecRevised(todo='briefingsearchflake', at=datetime(2026, 12, 21, 10, 5, 21, 227370), actor='assistant', spec=Flat(value=0.4), note=''))

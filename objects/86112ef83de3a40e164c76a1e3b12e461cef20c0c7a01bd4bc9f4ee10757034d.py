@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('8e15af26854a5d933cca1c4da25f6ff89d838cb66473709fb758e908dad7637a',), event=SpecRevised(todo='inboxcardwrap', at=datetime(2026, 12, 21, 10, 5, 25, 248883), actor='assistant', spec=Flat(value=0.45), note=''))

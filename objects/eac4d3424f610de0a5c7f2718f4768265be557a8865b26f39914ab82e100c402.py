@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('1dcb78bea6b900b4d37c585aa904c4106c7aea38662dbee8331174b953024d7e',), event=SpecRevised(todo='megaroadmap', at=datetime(2026, 12, 21, 10, 5, 29, 887491), actor='assistant', spec=Flat(value=0.35), note=''))

@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('41f1e98e8a17a3926ff0bea328fdbb21086c6a5ceb1eb71bee09f79f06e35520',), event=SpecRevised(todo='frontiertips', at=datetime(2026, 12, 21, 10, 5, 31, 463404), actor='assistant', spec=Flat(value=0.6), note=''))

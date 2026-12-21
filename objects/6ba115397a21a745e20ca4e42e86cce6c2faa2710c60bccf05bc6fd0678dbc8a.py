@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('83a07a5f67afe9f4aba80c031948421a86f74af41b123742fe0774475229e1df',), event=SpecRevised(todo='foldslow', at=datetime(2026, 12, 21, 10, 5, 16, 624157), actor='assistant', spec=Flat(value=0.45), note=''))
