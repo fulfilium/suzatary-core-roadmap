@@ -1,0 +1,1 @@
+Change(genesis='8d50d61b100e00ad43777bbffd74da11e9aaadb5b1965f8bbdf4716a8657a6eb', deps=('1fac8803009055d1f91830e0ea2daa50d9c58aac2c5c1291b6018507282af662',), event=Uninformative(name='ownlawshold', at=datetime(2026, 12, 21, 6, 52, 2, 796169), actor='reviewer', reason='laws 230 to 234 were written for the rival form, which passes them too (plan 3.7.6.4)'))
