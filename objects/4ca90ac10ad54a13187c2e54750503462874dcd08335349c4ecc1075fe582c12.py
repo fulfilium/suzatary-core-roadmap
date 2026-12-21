@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('1be78c449cec49efb5dd2b1edd890e45120754074e389435b1aa91d9d8b0e7ec',), event=SpecRevised(todo='linkbelief', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

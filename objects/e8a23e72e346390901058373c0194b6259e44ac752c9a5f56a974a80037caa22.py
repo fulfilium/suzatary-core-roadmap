@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('79190e2c3961cb3ea3b62e73b9df5699b251fc7c7f0a60eb1eb3ebcdfe5f1507',), event=EffectsRevised(todo='nonnixosdeploy', at=datetime(2026, 12, 21, 10, 0, 48, 522545), actor='assistant', effects=Open(moves=(('strangerinstalls', Move(bound=AtLeast(level=0.6), likelihood=1.0)),)), note=''))

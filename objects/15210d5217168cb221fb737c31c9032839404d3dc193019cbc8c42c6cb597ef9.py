@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('94a29c580f36cdb67abfd247607fff474bbecbb1029e3ca78373a099c44b4f46',), event=EffectsRevised(todo='lookupworld', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', effects=Open(moves=()), note=''))

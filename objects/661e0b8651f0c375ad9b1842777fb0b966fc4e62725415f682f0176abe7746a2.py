@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('1c40ac556572d9106a4e3d9005a5415b11fd1e163ec8487d0faee2cc2915c43a',), event=EffectsRevised(todo='quietlinkcard', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', effects=Open(moves=()), note=''))

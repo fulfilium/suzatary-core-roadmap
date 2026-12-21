@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('e86ca5e1428b00953110b867b56ed430062c0b6c7f2e36369b78e34246f95bc9',), event=SpecRevised(todo='admittedbytes2', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

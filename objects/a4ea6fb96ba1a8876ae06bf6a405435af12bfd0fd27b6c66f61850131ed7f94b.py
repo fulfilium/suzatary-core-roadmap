@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('7ded7b9a11a229a0dd607a869a1f6f17728ee3dd7f251e50da7ab7eca8c78f1d',), event=EffectsRevised(todo='keptreadings', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', effects=Open(moves=()), note=''))

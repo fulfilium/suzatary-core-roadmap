@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('ec1de3536ec2edb5bdc8219d6bfba8b8bfc2e386a267467dc7ad5a151e8135a2',), event=EffectsRevised(todo='codezoom', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', effects=Open(moves=()), note=''))

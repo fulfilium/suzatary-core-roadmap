@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('2a0cd067a4b0a8a17263812c6437c907d3b16fd749abd819b10ee3899d982790',), event=EffectsRevised(todo='cssfromtokens', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', effects=Open(moves=()), note=''))

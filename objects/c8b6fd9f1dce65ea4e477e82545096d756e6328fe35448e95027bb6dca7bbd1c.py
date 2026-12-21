@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('d8ac706f53da1ede7fa7a198cc160d66f0c967b37ff37a0084f187b64c5f02bb',), event=SpecRevised(todo='offlinebannercover', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

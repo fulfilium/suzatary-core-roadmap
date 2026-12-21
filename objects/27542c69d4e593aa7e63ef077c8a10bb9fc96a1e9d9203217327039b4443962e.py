@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('a06212a0035be08d923884770c936cc2f66601b1eae0b47dc48b38d13b572bd5',), event=EffectsRevised(todo='conversationbusy', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', effects=Open(moves=()), note=''))

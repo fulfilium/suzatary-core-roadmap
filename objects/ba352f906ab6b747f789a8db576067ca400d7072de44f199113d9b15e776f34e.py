@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('cf58b29c7bf450ec920085fd6aca33a30720d77b5e30ad0e45f48a5ed3c22b10',), event=EffectsRevised(todo='megaroadmap', at=datetime(2026, 12, 21, 10, 0, 48, 132609), actor='assistant', effects=Open(moves=(('unitsusable', Move(bound=AtLeast(level=0.55), likelihood=0.5)),)), note=''))

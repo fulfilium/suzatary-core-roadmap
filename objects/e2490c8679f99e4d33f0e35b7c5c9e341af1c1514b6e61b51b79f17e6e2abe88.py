@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('d981d05882e79e7c84bf4a8f54ab5762dd3858b32a645516bc5d47e3fc5a7d46',), event=SpecRevised(todo='heavylockflake', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

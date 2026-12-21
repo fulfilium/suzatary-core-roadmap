@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('171f2eff32d547e72625ba724aaddbc3b479d64a4c3171d62d5bb6175b9653f0',), event=SpecRevised(todo='keyboardsendflake', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

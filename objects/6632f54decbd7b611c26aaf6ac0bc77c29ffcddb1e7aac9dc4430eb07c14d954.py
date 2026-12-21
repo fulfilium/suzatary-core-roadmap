@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('7d7f04aa9b0d0c9682ebc8642ad4fd43011ff46dab316fefb8aab47db3d23251',), event=SpecRevised(todo='offlineflake', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

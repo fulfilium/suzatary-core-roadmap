@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('9d9a92401c3df1d3aad96d28c548c89765cbdde9512dccc05c13856cc383993e',), event=SpecRevised(todo='answerscards', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

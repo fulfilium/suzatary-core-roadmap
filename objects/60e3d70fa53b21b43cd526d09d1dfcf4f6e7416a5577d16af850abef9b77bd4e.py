@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('f75c5892fbe1aec9ed6649b07a39a2166aa9dcfff6fe32df032d21dfedbf8e7b',), event=EffectsRevised(todo='directmailonboarding', at=datetime(2026, 12, 21, 10, 0, 47, 742734), actor='assistant', effects=Open(moves=(('strangerinstalls', Move(bound=AtLeast(level=0.3), likelihood=0.5)),)), note=''))

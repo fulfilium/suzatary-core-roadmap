@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('477a4080e70f0a3e166ea9a1e14b5a6687d8ea03c40c18d84408677f752e0dab',), event=SpecRevised(todo='gmailoversize', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))

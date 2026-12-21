@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('6bd6dacd2507ebcc94195a246d8edde9d0ca0c31ca675353094483ae2ac35ad2',), event=EffectsRevised(todo='cardstanding1', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', effects=Open(moves=()), note=''))

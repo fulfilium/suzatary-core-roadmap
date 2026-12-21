@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('d56569217140f0213009d05a70d11f4da74a680b3ce49146397c4e11b3589f6d',), event=SpecRevised(todo='proposalfoldflake', at=datetime(2026, 12, 21, 10, 0, 49, 141666), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note=''))
