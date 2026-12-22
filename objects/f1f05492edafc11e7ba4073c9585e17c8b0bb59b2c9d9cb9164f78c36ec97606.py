@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('dec1d9f1b1610c4c74880a89ed121ec314930d351136da38cc086cd9e6f7875c',), event=Completed(todo='proposalfoldflake', at=datetime(2026, 12, 22, 12, 56, 33, 249713), actor='bmabsout', note="core #527: the shot's undo closes the card its act opened"))
