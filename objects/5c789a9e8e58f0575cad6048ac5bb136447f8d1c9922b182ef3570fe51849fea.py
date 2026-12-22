@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('1f57487cadc6dd548d904c4ed1ec809e399fce4fa696a9b0c19dcbd0cd5c14d3',), event=SpecRevised(todo='journeystime', at=datetime(2026, 12, 22, 21, 57, 33, 66791), actor='bmabsout', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +mergetolive +redsfromchange'))
