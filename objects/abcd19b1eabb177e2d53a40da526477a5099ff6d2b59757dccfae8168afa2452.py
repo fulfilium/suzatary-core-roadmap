@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('623d93f40070e8271f4a9f4821ba729bd71f57ad161d7b5c186d3ed99b36f356',), event=Completed(todo='judgekeeps', at=datetime(2026, 12, 22, 11, 42, 23, 507851), actor='assistant', note='live in 2.2.17: a level set on a goal keeps its links'))
