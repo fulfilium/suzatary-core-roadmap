@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('f54ff069ec8d07f0e40b37091c97b45123f53fb9ab0e71ce023255d9350609bf',), event=SpecRevised(todo='mergescan', at=datetime(2026, 12, 22, 9, 33, 18, 9300), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +nosendback +launchtomerge'))
