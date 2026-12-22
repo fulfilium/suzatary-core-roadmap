@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('dc88c4d402f285968b54e5ff2f8422254d8d4be54192237fadb562585c421743',), event=SpecRevised(todo='pinone', at=datetime(2026, 12, 22, 18, 11, 35, 78284), actor='bmabsout', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +launchtomerge +nosendback'))
