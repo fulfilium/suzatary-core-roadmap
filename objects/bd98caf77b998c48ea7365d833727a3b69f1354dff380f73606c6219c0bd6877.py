@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('5f71ef4210e6dde88415856c8f20e42fb8dd4c272740702d5673e479f68ea643',), event=SpecRevised(todo='judgekeeps', at=datetime(2026, 12, 22, 5, 50, 36, 471308), actor='assistant', spec=Offset(delta=0.1, term=Flat(value=0.0)), note='A write that reports success loses data'))
