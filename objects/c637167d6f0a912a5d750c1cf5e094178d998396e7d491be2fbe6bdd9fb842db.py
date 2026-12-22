@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('753301a924a456c7f37200696254f6131f2da4ccc2c96f5f00f2398032475690',), event=SpecRevised(todo='journeyfolded', at=datetime(2026, 12, 22, 17, 57, 48, 578308), actor='bmabsout', spec=Offset(delta=0.05, term=Flat(value=0.0)), note='No release can go live until it lands'))

@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('62306daba00259180486269c55bb0258f3ece9e30daf38e5f0c2c1b30de366ae',), event=SpecRevised(todo='journeyfolded', at=datetime(2026, 12, 22, 17, 57, 47, 780101), actor='bmabsout', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +redsfromchange'))
