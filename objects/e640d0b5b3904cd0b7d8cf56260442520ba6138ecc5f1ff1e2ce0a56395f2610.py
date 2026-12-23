@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('ca0fd80f0f527d8f1898cd331b8b2acb802a778ef93f3b8673574cd7ad2c6afc',), event=SpecRevised(todo='huskframewindow', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

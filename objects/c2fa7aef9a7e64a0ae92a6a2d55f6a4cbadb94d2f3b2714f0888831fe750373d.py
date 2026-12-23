@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('926ab0d803068ec1111d41f15c7470d26130bffcff7fe8e6f983c27de8a8c759',), event=SpecRevised(todo='frontiertips', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

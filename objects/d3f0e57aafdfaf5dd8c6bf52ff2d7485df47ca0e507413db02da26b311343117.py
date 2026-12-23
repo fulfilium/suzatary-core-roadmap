@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('77789049ee783f9c87a737bf67593362e425c5ba504b50b7f54497c3e0ebe63c',), event=SpecRevised(todo='livehalfcheap', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

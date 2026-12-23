@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('d2ee0e7287cb3aac0f4a7f728402b3065349e80757d98b0dd8a6a03a1cbce391',), event=SpecRevised(todo='cardstanding1', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

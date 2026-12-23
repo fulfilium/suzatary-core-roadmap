@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('74bde7e3d246444ce2eeacda9d2b96203a0e4d24cb334e8a6ca10073a0171d38',), event=SpecRevised(todo='firstdrawfree', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Flat(value=0.77), note='move the links to the todos'))

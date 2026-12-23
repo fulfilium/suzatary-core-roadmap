@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('29b9e8d10c2ad48595866fb89d38adcd97ef0eea27e6fa54c1a5ce55950e30c4',), event=SpecRevised(todo='livejourneys', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

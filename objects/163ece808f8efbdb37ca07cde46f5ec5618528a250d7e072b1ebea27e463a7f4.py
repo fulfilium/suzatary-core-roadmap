@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('9ef8fb70877193b5187e92339c3e38d59c70db1f0b3ce1098dda67534df6999c',), event=SpecRevised(todo='strangerinstalls', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Flat(value=0.65), note='move the links to the todos'))

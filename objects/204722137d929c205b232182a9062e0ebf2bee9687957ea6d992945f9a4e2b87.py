@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('3d6c4df186b7ee18b1a5682ea7da3ffbed1f903c999b0d8abc35114856fcc350',), event=SpecRevised(todo='devicereport1', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

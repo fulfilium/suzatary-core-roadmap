@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('671adc0899ada9055b35b17a13d8a8c1c32f181bec3d8c6bfc4555f4253fdfdb',), event=SpecRevised(todo='mailsyncs', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Flat(value=0.95), note='move the links to the todos'))

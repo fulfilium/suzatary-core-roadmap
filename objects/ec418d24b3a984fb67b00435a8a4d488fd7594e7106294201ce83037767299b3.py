@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('cf332c3b58e2a23333dc149a3b1a757452b2e16e1398eedf948490b182a4e290',), event=SpecRevised(todo='decisionjournal1', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

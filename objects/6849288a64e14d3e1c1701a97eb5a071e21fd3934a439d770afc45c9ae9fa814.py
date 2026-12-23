@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('cd6fac534b6738ec593eec84b52ebbf4c4b82a99b2360eefcce1b10a0da74228',), event=SpecRevised(todo='publicappbuild', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Flat(value=0.1), note='move the links to the todos'))

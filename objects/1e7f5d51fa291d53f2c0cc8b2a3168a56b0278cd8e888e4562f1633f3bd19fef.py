@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('10f60473dea217e13c5fa2837e38ee281d312ecda93254aac0dd92d1e2bf215f',), event=SpecRevised(todo='codezoom', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))

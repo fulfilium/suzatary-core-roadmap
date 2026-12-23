@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('de71a88388ea323fbce2a9ec80b9f120f28423c9a419d0a86833dd8b7955ade0',), event=SpecRevised(todo='secretstorelock', at=datetime(2026, 12, 23, 10, 58, 16, 786298), actor='assistant', spec=Absent(), note='move the links to the todos'))
