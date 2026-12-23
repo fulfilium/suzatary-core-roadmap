@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('e7893bb30ee1a14f1b04d5c8658ca3929ed0fa8be07290f0c9531e5a7ed1a342',), event=SpecRevised(todo='gatework', at=datetime(2026, 12, 23, 7, 5, 57, 319403), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +gatequick'))
