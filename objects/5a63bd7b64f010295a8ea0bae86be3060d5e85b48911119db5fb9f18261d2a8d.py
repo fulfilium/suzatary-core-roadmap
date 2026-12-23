@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('c799315ee6b7f0d3acc29f2cbcb3be4827c82d26ec42583ea1893b3a2a3bf17d',), event=SpecRevised(todo='goalcurve', at=datetime(2026, 12, 23, 3, 53, 31, 969774), actor='bmabsout', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +pagessaytrue'))
