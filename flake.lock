@@ -97,17 +97,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1798008702,
-        "narHash": "sha256-qltK40QlXP8a70x/2rmheYNDQnNCVO6UpZjTDl2URho=",
+        "lastModified": 1798038111,
+        "narHash": "sha256-5NEvufIRI3httV0iQRBWwtu5ZhhNwU0Q+GJNis6Mmvw=",
         "owner": "fulfilium",
         "repo": "prodrome",
-        "rev": "a569addb155c5a1067640d2ef2e9fcbcc6ba0ea2",
+        "rev": "bc7aaf6c8c936d535ca708b1fcb9f6c7ecac67a4",
         "type": "github"
       },
       "original": {
         "owner": "fulfilium",
         "repo": "prodrome",
-        "rev": "a569addb155c5a1067640d2ef2e9fcbcc6ba0ea2",
+        "rev": "bc7aaf6c8c936d535ca708b1fcb9f6c7ecac67a4",
         "type": "github"
       }
     },
@@ -127,17 +127,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797962950,
-        "narHash": "sha256-a+/Hg3n24yTY+qcEDMCtkXCzSsLJ2XDHDwx6FNeRnA8=",
+        "lastModified": 1798023384,
+        "narHash": "sha256-sHQZtun58+m7UnYQo9072kxG0XGl/vdVi5tj2IkbCoQ=",
         "owner": "fulfilium",
         "repo": "prosopon",
-        "rev": "b0ba859d58f70d334e857ce67207d4548fb0c07b",
+        "rev": "149e2de214172424a22cb9802552e0b8cbde5a63",
         "type": "github"
       },
       "original": {
         "owner": "fulfilium",
         "repo": "prosopon",
-        "rev": "b0ba859d58f70d334e857ce67207d4548fb0c07b",
+        "rev": "149e2de214172424a22cb9802552e0b8cbde5a63",
         "type": "github"
       }
     },
@@ -180,11 +180,11 @@
         "typst-design": "typst-design"
       },
       "locked": {
-        "lastModified": 1798032514,
-        "narHash": "sha256-/lCIC3uF9XjEHYLY5j2rpQDG9wC6DSquXXLYvZvCRSk=",
+        "lastModified": 1798045417,
+        "narHash": "sha256-YaIHPnORSu9gjdoBo7kwCw0n8UBXErDwARC1Ssrmalg=",
         "ref": "master",
-        "rev": "0196c28c6e9fbf45f20204634b9daa463fcc99ce",
-        "revCount": 4283,
+        "rev": "831b0404b23ff4738a6cc015a0ae29c853ef6866",
+        "revCount": 4345,
         "type": "git",
         "url": "https://github.com/fulfilium/suzatary-core"
       },
