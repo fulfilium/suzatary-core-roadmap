@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('1e8b60b1cf4adc470ce8d2b5d625d30b610a9eab0c4f79b5b749dd8919bde961',), event=SpecRevised(todo='webanswers', at=datetime(2026, 12, 23, 4, 18, 34, 349369), actor='assistant', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +inboxsaystrue +everyactionanswers'))
