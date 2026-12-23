@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('3574caf1dc05eeecf0b77ef6599b89cae8588659cca99430f8f63c5aef4d286d',), event=Completed(todo='goalcurve', at=datetime(2026, 12, 23, 11, 48, 30, 335219), actor='bmabsout', note='core 559, merged 2026-12-23: the law is tested and the gallery shows it; the live page is read at the next release'))
