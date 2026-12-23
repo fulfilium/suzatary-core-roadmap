@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('4ec3056066dfe64d40cf8e70080581d7cf5e7d4323e31dbf78945c5c62b8b1a7',), event=SpecRevised(todo='coldrounds', at=datetime(2026, 12, 23, 1, 40, 31, 686565), actor='bmabsout', spec=Offset(delta=0.5, term=Flat(value=0.0)), note='moves +secretarysaystrue'))
