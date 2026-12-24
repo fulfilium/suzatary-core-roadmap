@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('b537e879610029a6b194a9551add99514b9dfca0b59e6b699535cb6c4e2116ec',), event=Completed(todo='foldstays', at=datetime(2026, 12, 24, 2, 24, 33, 749522), actor='assistant', note='the release 2.2.26'))
