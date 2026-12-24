@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('202c62f9b654d053e415fca4c8b55a5c22dc03df8b0f976f21dd88a515732602',), event=Completed(todo='effectsdrawn', at=datetime(2026, 12, 24, 7, 13, 38, 815577), actor='bmabsout', note='Core pull request 571 is merged. The levels of its goals are written at the look at the live page.'))
