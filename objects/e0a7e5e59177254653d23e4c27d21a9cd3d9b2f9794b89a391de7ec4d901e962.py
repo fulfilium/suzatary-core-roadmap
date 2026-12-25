@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('6b47abaa6373f12aa7215025995179c678901f21f97188e63cc0a49a12200479',), event=Completed(todo='wantedorder', at=datetime(2026, 12, 25, 15, 6, 53, 535906), actor='bmabsout', note="Merged in core pull request 617: the server uses the library's order, and closed_order is gone."))
