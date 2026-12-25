@@ -223,11 +223,11 @@
         "typst-design": "typst-design"
       },
       "locked": {
-        "lastModified": 1798155425,
-        "narHash": "sha256-7fEVIQMPHTD3rcm9eC2QkfJ6QeTcCMKQtIw9gWSkfmw=",
+        "lastModified": 1798185719,
+        "narHash": "sha256-WXzakY42bzYC06SA7NofZoPEK3dGp9ntpzy+eeYpwfU=",
         "ref": "master",
-        "rev": "0c5936b28641467467a8dae6c2bcf7ad3909547e",
-        "revCount": 4731,
+        "rev": "36969f59820d06b15b398bcc017a525b02d927eb",
+        "revCount": 4743,
         "type": "git",
         "url": "https://github.com/fulfilium/suzatary-core"
       },
