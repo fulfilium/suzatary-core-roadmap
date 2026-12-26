@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('ddb609b9fce8dd050715c6bfd6acc6f5280905f6138ee283f29ad088bbe48bdf',), event=Completed(todo='erasetakesmadefiles', at=datetime(2026, 12, 26, 15, 41, 8, 751461), actor='bmabsout', note='core pull request 652, the law of the sent files extended to made files, whole gate green'))
