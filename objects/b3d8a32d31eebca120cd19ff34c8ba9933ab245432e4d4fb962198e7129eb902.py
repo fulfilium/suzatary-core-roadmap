@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('7396b479fe9afc4c9c4298b84d79177bdb19c36e489a97d31ff4c9d7a29dfce7',), event=Completed(todo='sentliststaysopen', at=datetime(2026, 12, 27, 8, 6, 58, 467599), actor='bmabsout', note='core #670, merged as 97e4ec89; phone-light green with the redraw made in the same step as the opening'))
