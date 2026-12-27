@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('544b13d4c1e251e27e69a05042b0734b455bd88fdb6c59ca8e747d384c63ce09',), event=Completed(todo='journalall1', at=datetime(2026, 12, 27, 13, 59, 12, 146066), actor='bmabsout', note='core pull requests 656 and 666'))
