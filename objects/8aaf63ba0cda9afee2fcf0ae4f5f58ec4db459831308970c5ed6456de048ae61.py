@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('dbc96c056ed3cdabd5982ec752a43f9a7f07d1544b347149c9717cc462de5c1b',), event=Completed(todo='morescene', at=datetime(2026, 12, 28, 19, 44, 0, 579629), actor='bmabsout', note='core #689 merged as b61d191b: the scene waits for the row of lists before it reads the sheet; green in the gate'))
