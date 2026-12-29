@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('a41648208e7d18bf547f020502683a9b9b80a0a69d23dfe1d82c5d966c2907ca',), event=Completed(todo='inboxshared', at=datetime(2026, 12, 29, 14, 39, 52, 513846), actor='bmabsout', note='core 687 merged as 0363fb80; the whole gate green; the other places have rows of their own'))
