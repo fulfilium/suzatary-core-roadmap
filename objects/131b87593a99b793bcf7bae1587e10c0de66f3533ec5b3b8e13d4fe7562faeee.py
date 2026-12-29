@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('1d2a7bb583effb5fd70c67448827b4c21fdc282e615a65d3adbfd08c379f9129',), event=Completed(todo='gatework', at=datetime(2026, 12, 29, 21, 13, 59, 147396), actor='bmabsout', note='core #694 merged; timed lanes within their bound over 28 gates; the measured goal keeps its own count'))
