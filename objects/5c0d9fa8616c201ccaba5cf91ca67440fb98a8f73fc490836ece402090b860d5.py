@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('6a08c10dea5c844236b453225c013e5078ed6b5a5346214fe90c563bc0f91a98',), event=Completed(todo='herestrip', at=datetime(2026, 12, 29, 12, 38, 25, 324828), actor='bmabsout', note='core pull request 688, merged as fe61eaf2 on 2026-12-29; not live yet'))
