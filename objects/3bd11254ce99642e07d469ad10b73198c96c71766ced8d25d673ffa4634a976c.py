@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('a0c354e9c533040a855a55decdd55b0f141a16720136becbe195da350435cdda',), event=Completed(todo='agentroom', at=datetime(2026, 12, 31, 6, 2, 16, 695538), actor='bmabsout', note='The wider window is proved in the Prosopon repository; the figures are in the detail'))
