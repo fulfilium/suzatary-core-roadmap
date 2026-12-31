@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('e8c17bc53cd0141db65b6be31d59d6c864c5d28ca8e34196a4928088e3d38b51',), event=Completed(todo='calendaronce', at=datetime(2026, 12, 31, 6, 54, 23, 255920), actor='bmabsout', note='2.2.59 is live and the week from 31 December shows each meeting and holiday once at phone width'))
