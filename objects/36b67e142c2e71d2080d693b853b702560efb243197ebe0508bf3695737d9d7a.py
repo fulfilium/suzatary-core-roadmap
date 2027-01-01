@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('5aefeff78bb5d053464523347e253fce3ba197c607627149748ef3ca0552fb3b',), event=Completed(todo='anyalphabet', at=datetime(2027, 1, 1, 9, 32, 10, 446715), actor='bmabsout', note='core pull request 716 merged as 00c02948; a browser scene adds a Greek todo'))
