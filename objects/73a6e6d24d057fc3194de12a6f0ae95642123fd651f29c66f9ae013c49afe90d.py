@@ -1,0 +1,1 @@
+Change(genesis='e30427e699992327267add669c3bc989f6d16525ba6f493121eec7778638e0ce', deps=('7cc27009f330bfe075366e4225b97ca487613bebbf27c9dd1e1d7525fc9508ca',), event=Completed(todo='secretaryclosephone', at=datetime(2027, 1, 2, 7, 16, 18, 420329), actor='bmabsout', note='2.2.66, live at 412 px: the cross on the Secretary was pressed, and the Inbox stood there as before.'))
